@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\ayazl\\Desktop\\generic\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9DDB4A2C-387E-4174-AC7A-C151AD304539}|generic\\generic.csproj|c:\\users\\ayazl\\desktop\\generic\\generic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DDB4A2C-387E-4174-AC7A-C151AD304539}|generic\\generic.csproj|solutionrelative:generic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|c:\\users\\ayazl\\desktop\\generic\\generic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|solutionrelative:generic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|c:\\users\\ayazl\\desktop\\generic\\generic\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|solutionrelative:generic\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|c:\\users\\ayazl\\desktop\\generic\\generic\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|solutionrelative:generic\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|c:\\users\\ayazl\\desktop\\generic\\generic\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|solutionrelative:generic\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|c:\\users\\ayazl\\desktop\\generic\\generic\\groupmate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40533699-D994-60AA-F64E-6AC8A3B4899E}|generic\\generic.csproj|solutionrelative:generic\\groupmate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +30,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Teacher.cs",
+              "RelativeDocumentMoniker": "generic\\Teacher.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Teacher.cs",
+              "RelativeToolTip": "generic\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:43:00.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Groupmate.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Groupmate.cs",
+              "RelativeDocumentMoniker": "generic\\Groupmate.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Groupmate.cs",
+              "RelativeToolTip": "generic\\Groupmate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:42:29.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Student.cs",
+              "RelativeDocumentMoniker": "generic\\Student.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Student.cs",
+              "RelativeToolTip": "generic\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:41:48.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Person.cs",
+              "RelativeDocumentMoniker": "generic\\Person.cs",
+              "ToolTip": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Person.cs",
+              "RelativeToolTip": "generic\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:41:35.625Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +92,7 @@
               "RelativeDocumentMoniker": "generic\\Program.cs",
               "ToolTip": "C:\\Users\\ayazl\\Desktop\\generic\\generic\\Program.cs",
               "RelativeToolTip": "generic\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-06T08:14:03.696Z",
               "EditorCaption": ""
